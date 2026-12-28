@@ -9,7 +9,7 @@
 
 - 🖼️ I am also **a graphic designer & 3D Artist**
 
-- 📫 How to reach me **mshahabhasan@gmail.com**
+- 📫 How to reach me [www.linkedin.com/in/shahabai](https://www.linkedin.com/in/shahabai/)
 
 - 📄 Know about my experiences [www.shahabai.com](https://www.shahabai.com)
 
